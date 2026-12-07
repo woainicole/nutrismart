@@ -86,7 +86,7 @@ export default function PengajuanDiet() {
             pengajuan.diet_baru.nama,
             pengajuan.tanggal_berlaku
           )
-          if (admisirs?.ok) toast('Diet dikirim langsung ke AdmisiRS ✓', { icon: '🔗' })
+          if (admisirs?.ok) toast('Diet diantrekan ke AdmisiRS, diterapkan otomatis saat AdmisiRS terbuka ✓', { icon: '🔗' })
           else toast(`Diet diproses — AdmisiRS: ${admisirs?.pesan}`, { icon: '⚠️' })
         }
       } catch (eEmit) {
